@@ -1,0 +1,247 @@
+[
+  {
+    "timestamp": "2025-10-21 21:28:18",
+    "command": "open Chrome",
+    "source": "voice",
+    "success": true,
+    "message": "Opening chrome"
+  },
+  {
+    "timestamp": "2025-10-21 21:28:52",
+    "command": "open Chrome",
+    "source": "voice",
+    "success": true,
+    "message": "Opening chrome"
+  },
+  {
+    "timestamp": "2025-10-21 21:29:08",
+    "command": "open YouTube",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:29:19",
+    "command": "name in",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:29:27",
+    "command": "the technology",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:29:35",
+    "command": "attention project",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:29:54",
+    "command": "document",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:29:58",
+    "command": "name delete",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:30:04",
+    "command": "Google for",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:30:10",
+    "command": "open Google",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:30:18",
+    "command": "index error token Google shutdown",
+    "source": "voice",
+    "success": true,
+    "message": "Shutdown command received (disabled for safety)"
+  },
+  {
+    "timestamp": "2025-10-21 21:30:50",
+    "command": "open fire",
+    "source": "voice",
+    "success": true,
+    "message": "Attempting to open fire"
+  },
+  {
+    "timestamp": "2025-10-21 21:30:57",
+    "command": "open file name",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:31:03",
+    "command": "create",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:31:15",
+    "command": "create file Keerthana",
+    "source": "voice",
+    "success": true,
+    "message": "Created file: keerthana"
+  },
+  {
+    "timestamp": "2025-10-21 21:31:37",
+    "command": "delete file Keerthana",
+    "source": "voice",
+    "success": true,
+    "message": "Deleted file: keerthana"
+  },
+  {
+    "timestamp": "2025-10-21 21:31:52",
+    "command": "create a file on desktop",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:32:02",
+    "command": "desktop",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:32:21",
+    "command": "70%",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:32:30",
+    "command": "quit quit",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:32:51",
+    "command": "say exit or quit to stop exit",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:33:09",
+    "command": "work out exit key",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-21 21:33:20",
+    "command": "quit quit exit exit",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-22 17:46:43",
+    "command": "open Chrome",
+    "source": "voice",
+    "success": true,
+    "message": "Opening chrome"
+  },
+  {
+    "timestamp": "2025-10-22 17:47:01",
+    "command": "create file Keerthana",
+    "source": "voice",
+    "success": true,
+    "message": "Created file: keerthana"
+  },
+  {
+    "timestamp": "2025-10-22 17:47:08",
+    "command": "Keerthana ki great entry",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-22 17:47:14",
+    "command": "delete file Keerthana",
+    "source": "voice",
+    "success": true,
+    "message": "Deleted file: keerthana"
+  },
+  {
+    "timestamp": "2025-10-22 17:47:24",
+    "command": "play music",
+    "source": "voice",
+    "success": true,
+    "message": "Playing music"
+  },
+  {
+    "timestamp": "2025-10-22 17:47:43",
+    "command": "separate compiler and create compiler",
+    "source": "voice",
+    "success": true,
+    "message": "Created folder: compiler"
+  },
+  {
+    "timestamp": "2025-10-23 11:34:11",
+    "command": "open Chrome",
+    "source": "voice",
+    "success": true,
+    "message": "Opening chrome"
+  },
+  {
+    "timestamp": "2025-10-23 11:34:29",
+    "command": "what is happening ho rahe",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-23 11:34:40",
+    "command": "is the external environment install",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-23 11:34:44",
+    "command": "CN project",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-23 11:34:52",
+    "command": "exit",
+    "source": "voice",
+    "success": false,
+    "message": "No result"
+  },
+  {
+    "timestamp": "2025-10-23 11:35:30",
+    "command": "create a word file",
+    "source": "text",
+    "success": false,
+    "message": "No result"
+  }
+]
